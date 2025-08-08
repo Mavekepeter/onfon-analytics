@@ -6,6 +6,7 @@ import morgan from 'morgan'
 import bodyParser from 'body-parser'
 import dashboardRoutes from "./routes/dashboardRoutes"
 import productRoutes from "./routes/productRoutes"
+import userRoutes from "./routes/userRoutes"
 
 const app = express();
 app.use(express.json());
@@ -19,6 +20,7 @@ app.use(cors());
 /*ROUTS IMPORT*/ 
 app.use("/dashboard",dashboardRoutes)
 app.use("/products",productRoutes)
+app.use("/users",userRoutes)
 dotenv.config()
 
 const port = process.env.PORT || 3001;
